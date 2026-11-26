@@ -1,0 +1,19 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+backend/venv/
+venv/
+
+# Local secrets and environment files
+.env
+backend/.env
+
+# Node dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
