@@ -12,7 +12,6 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 
 from pathlib import Path
 from datetime import timedelta
-import os
 
 # 引入 PyMySQL 替代 MySQLdb
 import pymysql
@@ -21,8 +20,9 @@ pymysql.install_as_MySQLdb()
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# Keep secrets out of source control. Set these environment variables locally.
-SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'local-development-only-change-before-deploy')
+# SECURITY WARNING: keep the secret key used in production secret!
+#设置你自己的安全密钥
+SECRET_KEY = 'Set_up_your_security_key'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -82,10 +82,10 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'saas_db',          # 数据库名，请提前创建
-        'USER': os.environ.get('DB_USER', 'root'),
-        'PASSWORD': os.environ.get('DB_PASSWORD', ''),
-        'HOST': os.environ.get('DB_HOST', '127.0.0.1'),
-        'PORT': os.environ.get('DB_PORT', '3306'),
+        'USER': 'MySQL用户名',             # 你的 MySQL 用户名
+        'PASSWORD': 'MySQL密码', # 你的 MySQL 密码，请修改
+        'HOST': '127.0.0.1',
+        'PORT': '3306',
     }
 }
 

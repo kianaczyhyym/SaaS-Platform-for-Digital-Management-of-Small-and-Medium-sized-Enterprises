@@ -1,6 +1,7 @@
-# Python bytecode and virtual environments
+# Python cache and virtual environments
 __pycache__/
 *.py[cod]
+*.pyo
 backend/venv/
 venv/
 
@@ -9,13 +10,13 @@ venv/
 backend/.env
 
 # Node dependencies and build output
-frontend/node_modules/
-frontend/dist/
 node_modules/
+frontend/node_modules/
 dist/
+frontend/dist/
 
-# Editors and OS files
-.vscode/
+# Local editor and OS files
 .idea/
+.vscode/
 .DS_Store
 Thumbs.db
