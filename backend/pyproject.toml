@@ -1,0 +1,26 @@
+[project]
+name = "saas-platform"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kianaczyhyym", email = "kiana.czyhyym.@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "django",
+    "djangorestframework",
+    "pymysql",
+    "django-cors-headers",
+    "djangorestframework-simplejwt",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+saas-platform = "saas_platform:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+[tool.uv]
+package = false
